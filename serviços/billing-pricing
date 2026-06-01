@@ -1,0 +1,62 @@
+# 💰 Billing & Pricing
+
+> Um dos domínios com mais peso no exame. Não negligencie!
+
+---
+
+## Modelos de preço da AWS
+
+| Modelo | Descrição |
+|---|---|
+| **Pay-as-you-go** | Paga só pelo que usar, sem contrato |
+| **Save when you reserve** | Reserva capacidade com desconto (1 ou 3 anos) |
+| **Pay less by using more** | Quanto mais usa, menor o preço por unidade (S3) |
+| **Pay less as AWS grows** | AWS repassa reduções de custo aos clientes |
+
+---
+
+## Tipos de instância EC2 por custo
+
+| Tipo | Custo | Quando usar |
+|---|---|---|
+| **On-Demand** | Mais caro | Workloads imprevisíveis |
+| **Reserved** | Até 72% desconto | Workloads previsíveis, longa duração |
+| **Spot** | Até 90% desconto | Tolerante a interrupções |
+| **Savings Plans** | Até 66% desconto | Compromisso de uso ($/hora) |
+
+---
+
+## Ferramentas de custo
+
+| Ferramenta | Para que serve |
+|---|---|
+| **Cost Explorer** | Visualizar e analisar gastos históricos |
+| **AWS Budgets** | Criar alertas quando custo/uso excede um limite |
+| **Pricing Calculator** | Estimar custo antes de usar |
+| **TCO Calculator** | Comparar on-premise vs AWS |
+| **Cost & Usage Report** | Relatório detalhado para análise profunda |
+
+---
+
+## Planos de suporte
+
+| Plano | Preço | Destaque |
+|---|---|---|
+| **Basic** | Gratuito | Documentação + fóruns |
+| **Developer** | A partir de $29/mês | Suporte técnico por e-mail |
+| **Business** | A partir de $100/mês | Suporte 24/7, telefone |
+| **Enterprise** | A partir de $15.000/mês | TAM dedicado |
+
+---
+
+## Palavras-chave para a prova
+
+- `Free Tier` — 12 meses de uso gratuito em alguns serviços
+- `Consolidated Billing` — Fatura única para múltiplas contas (Organizations)
+- `Volume Discounts` — Desconto por volume no S3
+- `Reserved Instances` — Contrato para desconto
+- `Spot Instances` — Capacidade ociosa a preço reduzido
+
+---
+
+> 📌 **Dica de prova:** Quando a pergunta falar em "menor custo para workload estável e previsível" → **Reserved Instance**. Para "workload flexível e tolerante a interrupção" → **Spot Instance**.
